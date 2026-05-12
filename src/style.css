@@ -1,0 +1,79 @@
+:root {
+  color-scheme: dark;
+  font-family: "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(134, 239, 172, 0.18), transparent 34%),
+    linear-gradient(180deg, #0c1320 0%, #16263d 100%);
+  color: #eef4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.shell {
+  width: min(1480px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 24px 0 40px;
+}
+
+.hero {
+  display: grid;
+  gap: 18px;
+}
+
+.copy {
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 28px;
+  background: rgba(7, 12, 22, 0.72);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #86efac;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.lede {
+  max-width: 60ch;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(3, 8, 16, 0.72);
+}
+
+.panel-grid {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.panel {
+  padding: 20px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(7, 12, 22, 0.72);
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    width: min(100vw - 20px, 1480px);
+    padding-top: 14px;
+  }
+}
