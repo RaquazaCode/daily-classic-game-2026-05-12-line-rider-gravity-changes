@@ -1,0 +1,289 @@
+{
+  "seed": 20260512,
+  "mode": "finished",
+  "elapsedMs": 4260,
+  "finishTimeMs": 4260,
+  "score": 2164,
+  "bestScore": 2164,
+  "gravityMode": "down",
+  "gatesCrossed": 2,
+  "speedPxPerSec": 520,
+  "totalTrackProgressPx": 1630.98,
+  "trackLengthPx": 1630.98,
+  "progressPercent": 100,
+  "segmentIndex": 7,
+  "segmentId": "finish-run",
+  "selectedAnchorId": null,
+  "placedSlotIds": [
+    "ridge-bridge",
+    "canyon-link",
+    "ceiling-ribbon",
+    "landing-spine"
+  ],
+  "lineBudget": 4,
+  "remainingSlots": 0,
+  "nextRequiredSlotId": null,
+  "starsCollected": [
+    "lumen-1",
+    "lumen-2",
+    "lumen-3"
+  ],
+  "starsCollectedCount": 3,
+  "statusLine": "Finish in 4.26s. Enter reruns this build, R clears it.",
+  "recentEvents": [
+    "Launch engaged. Ride the chalk line into the first valley.",
+    "Lumen star +120.",
+    "Lumen star +120.",
+    "Inversion Gate +180.",
+    "Lumen star +120.",
+    "Return Gate +180.",
+    "Finish bonus +1183.",
+    "Run complete with 3/3 stars and 2 gravity gates."
+  ],
+  "world": {
+    "width": 1560,
+    "height": 840
+  },
+  "rider": {
+    "x": 1548,
+    "y": 584,
+    "angleDeg": 23.57
+  },
+  "anchors": [
+    {
+      "id": "start",
+      "label": "Start",
+      "x": 124,
+      "y": 248,
+      "selected": false
+    },
+    {
+      "id": "ridge",
+      "label": "Ridge",
+      "x": 294,
+      "y": 332,
+      "selected": false
+    },
+    {
+      "id": "valley",
+      "label": "Valley",
+      "x": 482,
+      "y": 418,
+      "selected": false
+    },
+    {
+      "id": "cliff",
+      "label": "Cliff",
+      "x": 676,
+      "y": 510,
+      "selected": false
+    },
+    {
+      "id": "inversion",
+      "label": "Inversion",
+      "x": 874,
+      "y": 350,
+      "selected": false
+    },
+    {
+      "id": "ceiling",
+      "label": "Ceiling",
+      "x": 1064,
+      "y": 292,
+      "selected": false
+    },
+    {
+      "id": "descent",
+      "label": "Descent",
+      "x": 1236,
+      "y": 398,
+      "selected": false
+    },
+    {
+      "id": "landing",
+      "label": "Landing",
+      "x": 1438,
+      "y": 536,
+      "selected": false
+    },
+    {
+      "id": "finish",
+      "label": "Finish",
+      "x": 1548,
+      "y": 584,
+      "selected": false
+    }
+  ],
+  "slots": [
+    {
+      "id": "ridge-bridge",
+      "label": "Ridge Bridge",
+      "start": "ridge",
+      "end": "valley",
+      "built": true
+    },
+    {
+      "id": "canyon-link",
+      "label": "Canyon Link",
+      "start": "valley",
+      "end": "cliff",
+      "built": true
+    },
+    {
+      "id": "ceiling-ribbon",
+      "label": "Ceiling Ribbon",
+      "start": "inversion",
+      "end": "ceiling",
+      "built": true
+    },
+    {
+      "id": "landing-spine",
+      "label": "Landing Spine",
+      "start": "descent",
+      "end": "landing",
+      "built": true
+    }
+  ],
+  "track": [
+    {
+      "id": "launch-ramp",
+      "label": "Launch Ramp",
+      "type": "fixed",
+      "slotId": null,
+      "built": true,
+      "start": {
+        "x": 124,
+        "y": 248
+      },
+      "end": {
+        "x": 294,
+        "y": 332
+      }
+    },
+    {
+      "id": "ridge-bridge",
+      "label": "Ridge Bridge",
+      "type": "slot",
+      "slotId": "ridge-bridge",
+      "built": true,
+      "start": {
+        "x": 294,
+        "y": 332
+      },
+      "end": {
+        "x": 482,
+        "y": 418
+      }
+    },
+    {
+      "id": "canyon-link",
+      "label": "Canyon Link",
+      "type": "slot",
+      "slotId": "canyon-link",
+      "built": true,
+      "start": {
+        "x": 482,
+        "y": 418
+      },
+      "end": {
+        "x": 676,
+        "y": 510
+      }
+    },
+    {
+      "id": "inversion-ramp",
+      "label": "Inversion Ramp",
+      "type": "fixed",
+      "slotId": null,
+      "built": true,
+      "start": {
+        "x": 676,
+        "y": 510
+      },
+      "end": {
+        "x": 874,
+        "y": 350
+      }
+    },
+    {
+      "id": "ceiling-ribbon",
+      "label": "Ceiling Ribbon",
+      "type": "slot",
+      "slotId": "ceiling-ribbon",
+      "built": true,
+      "start": {
+        "x": 874,
+        "y": 350
+      },
+      "end": {
+        "x": 1064,
+        "y": 292
+      }
+    },
+    {
+      "id": "descent-ramp",
+      "label": "Descent Ramp",
+      "type": "fixed",
+      "slotId": null,
+      "built": true,
+      "start": {
+        "x": 1064,
+        "y": 292
+      },
+      "end": {
+        "x": 1236,
+        "y": 398
+      }
+    },
+    {
+      "id": "landing-spine",
+      "label": "Landing Spine",
+      "type": "slot",
+      "slotId": "landing-spine",
+      "built": true,
+      "start": {
+        "x": 1236,
+        "y": 398
+      },
+      "end": {
+        "x": 1438,
+        "y": 536
+      }
+    },
+    {
+      "id": "finish-run",
+      "label": "Finish Run",
+      "type": "fixed",
+      "slotId": null,
+      "built": true,
+      "start": {
+        "x": 1438,
+        "y": 536
+      },
+      "end": {
+        "x": 1548,
+        "y": 584
+      }
+    }
+  ],
+  "gates": [
+    {
+      "id": "inversion-gate",
+      "x": 874,
+      "y": 514,
+      "height": 180,
+      "mode": "up",
+      "label": "Inversion",
+      "active": true
+    },
+    {
+      "id": "return-gate",
+      "x": 1064,
+      "y": 220,
+      "height": 174,
+      "mode": "down",
+      "label": "Return",
+      "active": true
+    }
+  ]
+}

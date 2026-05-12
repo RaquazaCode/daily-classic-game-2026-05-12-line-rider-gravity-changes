@@ -1,0 +1,98 @@
+[
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 253,
+    "mouse_y": 454,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 396,
+    "mouse_y": 519,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 396,
+    "mouse_y": 519,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 543,
+    "mouse_y": 589,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 693,
+    "mouse_y": 467,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 838,
+    "mouse_y": 423,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 968,
+    "mouse_y": 504,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 1121,
+    "mouse_y": 608,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 201,
+    "mouse_y": 165,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 305,
+    "mouse_y": 165,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 305,
+    "mouse_y": 165,
+    "frames": 1
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 407,
+    "mouse_y": 165,
+    "frames": 1
+  }
+]
